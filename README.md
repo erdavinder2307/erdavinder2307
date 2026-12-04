@@ -2,9 +2,7 @@
 
 <div align="center">
 
-<h1>Davinder Pal</h1>
-
-<h3>Founder @ Solidev Electrosoft &nbsp;·&nbsp; Full Stack AI Developer &nbsp;·&nbsp; SaaS Builder &nbsp;·&nbsp; Freelance Engineering Partner</h3>
+<img src="assets/hero.jpg" alt="Davinder Pal: founder of Solidev Electrosoft, full-stack AI developer and SaaS builder" width="100%" />
 
 <p>
   <a href="https://www.solidevelectrosoft.com" target="_blank" rel="noopener noreferrer">
@@ -22,8 +20,6 @@
 </p>
 
 <img src="https://img.shields.io/badge/✅_Available_for_New_Projects-2ea44f?style=flat-square" alt="Available" />
-
-<p><strong>13+ years &nbsp;·&nbsp; 25+ systems delivered &nbsp;·&nbsp; Chandigarh, India</strong></p>
 
 </div>
 
@@ -95,16 +91,56 @@ I work as an engineering partner for startups and businesses that need:
 
 Products I've designed, built, and shipped to real users:
 
-| Product | What It Does | Links |
-|---|---|---|
-| **Solidev Books** | Financial OS — invoices, inventory, payments & workflow automation | <a href="https://www.solidevbooks.com" target="_blank" rel="noopener noreferrer">🌐 Website</a> |
-| **SolidCare** | Healthcare EHR platform — multi-tenant, HIPAA-aligned | <a href="https://solidcare.org" target="_blank" rel="noopener noreferrer">🌐 Website</a> |
-| **AdoPals** | Pet adoption & community platform — Flutter + Firebase | <a href="https://adopals.com" target="_blank" rel="noopener noreferrer">🌐 Website</a> |
-| **DecideMate Pro** | AI-powered decision framework — spin wheel, insights, logic tools | <a href="https://apps.apple.com/us/app/decidemate-pro/id6738579894" target="_blank" rel="noopener noreferrer">📱 App Store</a> |
-| **Solid Store** | Curated app marketplace built on Solidev infrastructure | <a href="https://store.solidevelectrosoft.com" target="_blank" rel="noopener noreferrer">🌐 Website</a> |
-| **SolidTrack** | Real-time asset & field operations tracking system | <a href="https://apps.apple.com/us/app/solid-track-app/id6751640011" target="_blank" rel="noopener noreferrer">📱 App Store</a>|
-| **Mindset Fuel** | AI-powered habit & mindset coach app | <a href="https://apps.apple.com/us/app/mindset-fuel/id6757799330" target="_blank" rel="noopener noreferrer">📱 App Store</a> |
-| **ProTech Wallet** | Digital wallet & personal finance tracker | *In Development* |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6751640011" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidtrack.jpg" alt="SolidTrack" width="100%" /></a><br />
+      <b>SolidTrack</b>: Strength, cardio and nutrition tracker for iPhone with an Apple Watch app and an AI coach<br />
+      <a href="https://apps.apple.com/app/id6751640011" target="_blank" rel="noopener noreferrer">📱 App Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.solidevbooks.com" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidev-books.jpg" alt="Solidev Books" width="100%" /></a><br />
+      <b>Solidev Books</b>: GST-ready invoicing and accounting for Indian small businesses<br />
+      <a href="https://www.solidevbooks.com" target="_blank" rel="noopener noreferrer">🌐 Website</a> · <a href="https://demo.solidevbooks.com">▶ Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://solidcare.org" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidcare.jpg" alt="SolidCare" width="100%" /></a><br />
+      <b>SolidCare</b>: Clinic operations platform: patients, appointments, consultations, prescriptions, GST billing<br />
+      <a href="https://solidcare.org" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6738579894" target="_blank" rel="noopener noreferrer"><img src="assets/card-decidemate.jpg" alt="DecideMate Pro" width="100%" /></a><br />
+      <b>DecideMate Pro</b>: Decision helper: write down your options, spin the dial, see insights<br />
+      <a href="https://apps.apple.com/app/id6738579894" target="_blank" rel="noopener noreferrer">📱 App Store</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6757799330" target="_blank" rel="noopener noreferrer"><img src="assets/card-mindset-fuel.jpg" alt="Mindset Fuel" width="100%" /></a><br />
+      <b>Mindset Fuel</b>: Turns what you are facing into a fitting quote, an AI insight and a phone wallpaper<br />
+      <a href="https://apps.apple.com/app/id6757799330" target="_blank" rel="noopener noreferrer">📱 App Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.solidev.store" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidev-store.jpg" alt="Solidev Store" width="100%" /></a><br />
+      <b>Solidev Store</b>: Our own Android app store: verified apps, a website and a native store app<br />
+      <a href="https://www.solidev.store" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://adopals.com" target="_blank" rel="noopener noreferrer"><img src="assets/card-adopals.jpg" alt="AdoPals" width="100%" /></a><br />
+      <b>AdoPals</b>: Pet adoption and community platform, Flutter + Firebase<br />
+      <a href="https://adopals.com" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/card-protech-wallet.jpg" alt="ProTech Wallet" width="100%" /><br />
+      <b>ProTech Wallet</b>: Personal money book for India: accounts, investments and bank statements<br />
+      🛠️ In development
+    </td>
+  </tr>
+</table>
 
 ---
 
