@@ -95,8 +95,8 @@ Products I've designed, built, and shipped to real users:
   <tr>
     <td width="50%" valign="top">
       <a href="https://apps.apple.com/app/id6751640011" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidtrack.jpg" alt="SolidTrack" width="100%" /></a><br />
-      <b>SolidTrack</b>: Strength, cardio and nutrition tracker for iPhone with an Apple Watch app and an AI coach<br />
-      <a href="https://apps.apple.com/app/id6751640011" target="_blank" rel="noopener noreferrer">📱 App Store</a>
+      <b>SolidTrack</b>: Strength, cardio and nutrition tracker for iPhone and Android, with an Apple Watch app and an AI coach<br />
+      <a href="https://apps.apple.com/app/id6751640011" target="_blank" rel="noopener noreferrer">📱 App Store</a> · <a href="https://galaxystore.samsung.com/detail/com.solidevelectrosoft.solidtrack" target="_blank" rel="noopener noreferrer">🤖 Galaxy Store</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.solidevbooks.com" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidev-books.jpg" alt="Solidev Books" width="100%" /></a><br />
@@ -120,7 +120,7 @@ Products I've designed, built, and shipped to real users:
     <td width="50%" valign="top">
       <a href="https://apps.apple.com/app/id6757799330" target="_blank" rel="noopener noreferrer"><img src="assets/card-mindset-fuel.jpg" alt="Mindset Fuel" width="100%" /></a><br />
       <b>Mindset Fuel</b>: Turns what you are facing into a fitting quote, an AI insight and a phone wallpaper<br />
-      <a href="https://apps.apple.com/app/id6757799330" target="_blank" rel="noopener noreferrer">📱 App Store</a>
+      <a href="https://apps.apple.com/app/id6757799330" target="_blank" rel="noopener noreferrer">📱 App Store</a> · <a href="https://galaxystore.samsung.com/detail/com.solidevelectrosoft.mindsetfuel" target="_blank" rel="noopener noreferrer">🤖 Galaxy Store</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.solidev.store" target="_blank" rel="noopener noreferrer"><img src="assets/card-solidev-store.jpg" alt="Solidev Store" width="100%" /></a><br />
@@ -144,8 +144,24 @@ Products I've designed, built, and shipped to real users:
 
 ---
 
-## iOS Apps on the App Store
+## Our Apps in the Stores
 
+<p>
+  <a href="https://apps.apple.com/app/id6751640011" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/SolidTrack-Download_on_App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="SolidTrack — App Store" />
+  </a>
+  <a href="https://galaxystore.samsung.com/detail/com.solidevelectrosoft.solidtrack" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/SolidTrack-Get_it_on_Galaxy_Store-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="SolidTrack — Galaxy Store" />
+  </a>
+</p>
+<p>
+  <a href="https://apps.apple.com/app/id6757799330" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Mindset_Fuel-Download_on_App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Mindset Fuel — App Store" />
+  </a>
+  <a href="https://galaxystore.samsung.com/detail/com.solidevelectrosoft.mindsetfuel" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Mindset_Fuel-Get_it_on_Galaxy_Store-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="Mindset Fuel — Galaxy Store" />
+  </a>
+</p>
 <p>
   <a href="https://apps.apple.com/us/app/decidemate-pro/id6738579894" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/DecideMate_Pro-Download_on_App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="DecideMate Pro — App Store" />
