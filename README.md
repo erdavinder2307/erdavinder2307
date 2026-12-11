@@ -113,7 +113,7 @@ Products I've designed, built, and shipped to real users:
     <td width="50%" valign="top">
       <a href="https://apps.apple.com/app/id6738579894" target="_blank" rel="noopener noreferrer"><img src="assets/card-decidemate.jpg" alt="DecideMate Pro" width="100%" /></a><br />
       <b>DecideMate Pro</b>: Decision helper: write down your options, spin the dial, see insights<br />
-      <a href="https://apps.apple.com/app/id6738579894" target="_blank" rel="noopener noreferrer">📱 App Store</a>
+      <a href="https://apps.apple.com/app/id6738579894" target="_blank" rel="noopener noreferrer">📱 App Store</a> · <a href="https://galaxystore.samsung.com/detail/com.solidevelectrosoft.decidematepro" target="_blank" rel="noopener noreferrer">🤖 Galaxy Store</a>
     </td>
   </tr>
   <tr>
@@ -165,6 +165,9 @@ Products I've designed, built, and shipped to real users:
 <p>
   <a href="https://apps.apple.com/us/app/decidemate-pro/id6738579894" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/DecideMate_Pro-Download_on_App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="DecideMate Pro — App Store" />
+  </a>
+  <a href="https://galaxystore.samsung.com/detail/com.solidevelectrosoft.decidematepro" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/DecideMate-Get_it_on_Galaxy_Store-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="DecideMate — Galaxy Store" />
   </a>
 </p>
 <p>
